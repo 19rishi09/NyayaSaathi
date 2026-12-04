@@ -1,0 +1,65 @@
+# Free legal help and official helplines, shown at the top of "Find a lawyer".
+# NOTHING HERE HAS BEEN CHECKED BY A PERSON YET: every entry is "verified: false" and the website says so.
+# Before launch, check each phone number and website on the official source, then set verified: true and fill in checked_on.
+# If you are not sure of a website or number, leave it null: no link is better than a wrong one.
+items:
+  - id: nalsa
+    kind: legal_aid
+    name: {en: "National Legal Services Authority (NALSA)", hi: "राष्ट्रीय विधिक सेवा प्राधिकरण (NALSA)"}
+    description:
+      en: "Free legal services for people who qualify. The helpline can tell you how to reach your State or District Legal Services Authority."
+      hi: "पात्र लोगों के लिए निःशुल्क कानूनी सेवाएँ। हेल्पलाइन बता सकती है कि अपने राज्य या ज़िला विधिक सेवा प्राधिकरण तक कैसे पहुँचें।"
+    phone: "15100"
+    website: "https://nalsa.gov.in"
+    verified: false
+    checked_on: null
+  - id: dlsa
+    kind: legal_aid
+    name: {en: "District Legal Services Authority", hi: "ज़िला विधिक सेवा प्राधिकरण"}
+    description:
+      en: "Each district has one, usually in the district court complex. Ask there for a free lawyer if you qualify."
+      hi: "हर ज़िले में एक होता है, आमतौर पर ज़िला न्यायालय परिसर में। पात्र होने पर वहाँ निःशुल्क वकील माँगें।"
+    phone: null
+    website: null
+    verified: false
+    checked_on: null
+  - id: tele_law
+    kind: legal_aid
+    name: {en: "Tele-Law", hi: "टेली-लॉ"}
+    description:
+      en: "Legal advice by phone or video through Common Service Centres. Ask at your nearest Common Service Centre."
+      hi: "कॉमन सर्विस सेंटर के ज़रिए फ़ोन या वीडियो पर कानूनी सलाह। अपने नज़दीकी कॉमन सर्विस सेंटर पर पूछें।"
+    phone: null
+    website: null
+    verified: false
+    checked_on: null
+  - id: consumer_helpline
+    kind: helpline
+    name: {en: "National Consumer Helpline", hi: "राष्ट्रीय उपभोक्ता हेल्पलाइन"}
+    description:
+      en: "Help with a complaint against a seller or company, before you go to a Consumer Commission."
+      hi: "उपभोक्ता आयोग जाने से पहले, किसी विक्रेता या कंपनी के खिलाफ़ शिकायत में मदद।"
+    phone: "1915"
+    website: "https://consumerhelpline.gov.in"
+    verified: false
+    checked_on: null
+  - id: cyber
+    kind: helpline
+    name: {en: "Cyber crime helpline", hi: "साइबर अपराध हेल्पलाइन"}
+    description:
+      en: "Report online fraud as soon as you can, and tell your bank at the same time."
+      hi: "ऑनलाइन धोखाधड़ी की रिपोर्ट जितनी जल्दी हो सके करें, और उसी समय अपने बैंक को बताएँ।"
+    phone: "1930"
+    website: "https://cybercrime.gov.in"
+    verified: false
+    checked_on: null
+  - id: emergency
+    kind: emergency
+    name: {en: "Emergency number", hi: "आपातकालीन नंबर"}
+    description:
+      en: "If you or someone else is in danger right now, call this number."
+      hi: "अगर आप या कोई और अभी खतरे में है, तो इस नंबर पर कॉल करें।"
+    phone: "112"
+    website: null
+    verified: false
+    checked_on: null

@@ -1,0 +1,73 @@
+id: rti_application
+draft_type: rti
+title: {en: "RTI application", hi: "RTI आवेदन"}
+description:
+  en: "A request for information from a public authority under the Right to Information Act."
+  hi: "सूचना का अधिकार अधिनियम के अंतर्गत किसी लोक प्राधिकरण से सूचना माँगने का आवेदन।"
+required_fields:
+  - {key: applicant_name, type: text, from_facts: parties.user, use_account_name: true, label: {en: "Your full name", hi: "आपका पूरा नाम"}, help: {en: "", hi: ""}}
+  - {key: address, type: textarea, label: {en: "Your address", hi: "आपका पता"}, help: {en: "Where the reply should be sent.", hi: "जहाँ जवाब भेजा जाए।"}}
+  - {key: department, type: text, from_facts: parties.opposite_party, label: {en: "Office or department you are asking", hi: "जिस कार्यालय या विभाग से पूछ रहे हैं"}, help: {en: "", hi: ""}}
+  - {key: subject, type: text, label: {en: "Subject in a few words", hi: "विषय, कुछ शब्दों में"}, help: {en: "", hi: ""}}
+  - {key: information_sought, type: textarea, label: {en: "The information you want", hi: "आप कौन सी सूचना चाहते हैं"}, help: {en: "Ask clear, separate questions. Number them.", hi: "साफ़ और अलग-अलग प्रश्न पूछें। उन्हें क्रम संख्या दें।"}}
+body:
+  en: |
+    To,
+    The Public Information Officer
+    {{department}}
+
+    Date: ____________________
+
+    Subject: {{subject}}
+
+    Sir/Madam,
+
+    Under the Right to Information Act, 2005, I request the following information:
+
+    {{information_sought}}
+
+    Background
+    {{facts_narrative}}
+
+    Provisions relied on
+    {{grounds}}
+
+    Please send the reply to the address below.
+    {{applicant_name}}
+    {{address}}
+
+    Documents attached
+    {{annexure_list}}
+
+    Yours faithfully,
+    {{applicant_name}}
+  hi: |
+    सेवा में,
+    लोक सूचना अधिकारी
+    {{department}}
+
+    दिनांक: ____________________
+
+    विषय: {{subject}}
+
+    महोदय/महोदया,
+
+    सूचना का अधिकार अधिनियम, 2005 के अंतर्गत मैं निम्न सूचना माँगता/माँगती हूँ:
+
+    {{information_sought}}
+
+    पृष्ठभूमि
+    {{facts_narrative}}
+
+    जिन प्रावधानों पर भरोसा किया गया
+    {{grounds}}
+
+    कृपया जवाब नीचे दिए पते पर भेजें।
+    {{applicant_name}}
+    {{address}}
+
+    संलग्न दस्तावेज़
+    {{annexure_list}}
+
+    भवदीय,
+    {{applicant_name}}

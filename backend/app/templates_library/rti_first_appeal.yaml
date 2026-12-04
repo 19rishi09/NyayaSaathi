@@ -1,0 +1,71 @@
+id: rti_first_appeal
+draft_type: rti_first_appeal
+title: {en: "RTI first appeal", hi: "RTI प्रथम अपील"}
+description:
+  en: "An appeal to the First Appellate Authority when there is no reply to your RTI application, or the reply is not satisfactory."
+  hi: "RTI आवेदन का जवाब न मिलने या जवाब असंतोषजनक होने पर प्रथम अपीलीय प्राधिकारी को अपील।"
+required_fields:
+  - {key: applicant_name, type: text, from_facts: parties.user, use_account_name: true, label: {en: "Your full name", hi: "आपका पूरा नाम"}, help: {en: "", hi: ""}}
+  - {key: address, type: textarea, label: {en: "Your address", hi: "आपका पता"}, help: {en: "", hi: ""}}
+  - {key: department, type: text, from_facts: parties.opposite_party, label: {en: "Office you applied to", hi: "जिस कार्यालय को आवेदन दिया था"}, help: {en: "", hi: ""}}
+  - {key: application_date, type: date, from_facts: dates.event, label: {en: "Date of your RTI application", hi: "आपके RTI आवेदन की तारीख"}, help: {en: "", hi: ""}}
+  - {key: registration_number, type: text, label: {en: "Registration number of the application", hi: "आवेदन की पंजीकरण संख्या"}, help: {en: "From the online receipt or the postal receipt, if you have it.", hi: "ऑनलाइन रसीद या डाक की रसीद से, अगर हो।"}}
+body:
+  en: |
+    To,
+    The First Appellate Authority
+    {{department}}
+
+    Date: ____________________
+
+    Subject: First appeal under the Right to Information Act, 2005
+
+    Sir/Madam,
+
+    1. My application
+    I applied for information on {{application_date}} (registration number: {{registration_number}}).
+
+    2. Facts
+    {{facts_narrative}}
+
+    3. Provisions relied on
+    {{grounds}}
+
+    4. Prayer
+    {{relief}}
+
+    Documents attached
+    {{annexure_list}}
+
+    Yours faithfully,
+    {{applicant_name}}
+    {{address}}
+  hi: |
+    सेवा में,
+    प्रथम अपीलीय प्राधिकारी
+    {{department}}
+
+    दिनांक: ____________________
+
+    विषय: सूचना का अधिकार अधिनियम, 2005 के अंतर्गत प्रथम अपील
+
+    महोदय/महोदया,
+
+    1. मेरा आवेदन
+    मैंने {{application_date}} को सूचना के लिए आवेदन किया था (पंजीकरण संख्या: {{registration_number}})।
+
+    2. तथ्य
+    {{facts_narrative}}
+
+    3. जिन प्रावधानों पर भरोसा किया गया
+    {{grounds}}
+
+    4. प्रार्थना
+    {{relief}}
+
+    संलग्न दस्तावेज़
+    {{annexure_list}}
+
+    भवदीय,
+    {{applicant_name}}
+    {{address}}

@@ -1,0 +1,90 @@
+id: legal_metrology_complaint
+draft_type: legal_metrology_complaint
+title: {en: "Complaint to the Legal Metrology department", hi: "वैध माप विज्ञान विभाग को शिकायत"}
+description:
+  en: "A letter to the state Legal Metrology department about a seller charging above the price printed on the pack."
+  hi: "छपी कीमत से ज़्यादा वसूलने वाले विक्रेता के बारे में राज्य के वैध माप विज्ञान विभाग को पत्र।"
+required_fields:
+  - {key: complainant_name, type: text, from_facts: parties.user, use_account_name: true, label: {en: "Your full name", hi: "आपका पूरा नाम"}, help: {en: "", hi: ""}}
+  - {key: address, type: textarea, label: {en: "Your address", hi: "आपका पता"}, help: {en: "", hi: ""}}
+  - {key: opposite_party, type: text, from_facts: parties.opposite_party, label: {en: "Name of the shop or seller", hi: "दुकान या विक्रेता का नाम"}, help: {en: "", hi: ""}}
+  - {key: opposite_party_address, type: textarea, label: {en: "Address of the shop", hi: "दुकान का पता"}, help: {en: "Take it from the bill or the shop board.", hi: "बिल या दुकान के बोर्ड से लें।"}}
+  - {key: purchase_date, type: date, from_facts: dates.event, label: {en: "Date of purchase", hi: "खरीदारी की तारीख"}, help: {en: "", hi: ""}}
+  - {key: product_name, type: text, from_facts: extra.product_name, label: {en: "Product", hi: "उत्पाद"}, help: {en: "For example: biscuits, 200 g pack.", hi: "जैसे: बिस्कुट, 200 ग्राम का पैकेट।"}}
+  - {key: price_charged, type: number, from_facts: derived.price_charged, label: {en: "Price you were charged (₹)", hi: "आपसे वसूली गई कीमत (₹)"}, help: {en: "", hi: ""}}
+  - {key: mrp_printed, type: number, from_facts: derived.mrp_printed, label: {en: "MRP printed on the product (₹)", hi: "उत्पाद पर छपा MRP (₹)"}, help: {en: "", hi: ""}}
+body:
+  en: |
+    To,
+    The Controller of Legal Metrology
+    (of the State or Union Territory where the shop is located)
+
+    From,
+    {{complainant_name}}
+    {{address}}
+
+    Date: ____________________
+
+    Subject: Complaint about a shop charging more than the price printed on the product
+
+    Sir/Madam,
+
+    I wish to complain about the following shop:
+    Name: {{opposite_party}}
+    Address: {{opposite_party_address}}
+
+    1. Facts
+    {{facts_narrative}}
+    Product: {{product_name}}
+    Date of purchase: {{purchase_date}}
+    Price charged: {{price_charged}}
+    Price printed on the product (MRP): {{mrp_printed}}
+
+    2. Provisions relied on
+    {{grounds}}
+
+    3. Request
+    {{relief}}
+
+    Documents attached
+    {{annexure_list}}
+
+    Yours faithfully,
+    {{complainant_name}}
+  hi: |
+    सेवा में,
+    नियंत्रक, वैध माप विज्ञान
+    (उस राज्य या केंद्र शासित प्रदेश के जहाँ दुकान स्थित है)
+
+    प्रेषक,
+    {{complainant_name}}
+    {{address}}
+
+    दिनांक: ____________________
+
+    विषय: उत्पाद पर छपी कीमत से अधिक वसूलने वाली दुकान की शिकायत
+
+    महोदय/महोदया,
+
+    मैं निम्न दुकान की शिकायत करना चाहता/चाहती हूँ:
+    नाम: {{opposite_party}}
+    पता: {{opposite_party_address}}
+
+    1. तथ्य
+    {{facts_narrative}}
+    उत्पाद: {{product_name}}
+    खरीदारी की तारीख: {{purchase_date}}
+    वसूली गई कीमत: {{price_charged}}
+    उत्पाद पर छपी कीमत (MRP): {{mrp_printed}}
+
+    2. जिन प्रावधानों पर भरोसा किया गया
+    {{grounds}}
+
+    3. अनुरोध
+    {{relief}}
+
+    संलग्न दस्तावेज़
+    {{annexure_list}}
+
+    भवदीय,
+    {{complainant_name}}

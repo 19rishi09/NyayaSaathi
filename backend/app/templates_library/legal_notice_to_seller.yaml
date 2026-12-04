@@ -1,0 +1,83 @@
+id: legal_notice_to_seller
+draft_type: legal_notice_to_seller
+title: {en: "Notice to the seller", hi: "विक्रेता को नोटिस"}
+description:
+  en: "A first written notice asking the seller to put the problem right within a stated time."
+  hi: "विक्रेता से तय समय में समस्या ठीक करने को कहने वाला पहला लिखित नोटिस।"
+required_fields:
+  - {key: complainant_name, type: text, from_facts: parties.user, use_account_name: true, label: {en: "Your full name", hi: "आपका पूरा नाम"}, help: {en: "", hi: ""}}
+  - {key: address, type: textarea, label: {en: "Your address", hi: "आपका पता"}, help: {en: "House or flat, street, city, state and PIN code.", hi: "मकान या फ़्लैट, गली, शहर, राज्य और पिन कोड।"}}
+  - {key: opposite_party, type: text, from_facts: parties.opposite_party, label: {en: "Seller or company", hi: "विक्रेता या कंपनी"}, help: {en: "", hi: ""}}
+  - {key: opposite_party_address, type: textarea, label: {en: "Address of the seller or company", hi: "विक्रेता या कंपनी का पता"}, help: {en: "Take it from the bill or the shop board.", hi: "बिल या दुकान के बोर्ड से लें।"}}
+  - {key: purchase_date, type: date, from_facts: dates.event, label: {en: "Date of purchase or of the problem", hi: "खरीदारी या समस्या की तारीख"}, help: {en: "", hi: ""}}
+  - {key: amount_paid, type: number, from_facts: amounts.paid, label: {en: "Amount you paid (₹)", hi: "आपने चुकाई राशि (₹)"}, help: {en: "", hi: ""}}
+  - {key: reply_days, type: number, label: {en: "Days you give the seller to respond", hi: "विक्रेता को जवाब के लिए दिए गए दिन"}, help: {en: "For example 15. This is your own choice.", hi: "जैसे 15। यह आपका अपना निर्णय है।"}}
+body:
+  en: |
+    NOTICE
+
+    Date: ____________________
+
+    To,
+    {{opposite_party}}
+    {{opposite_party_address}}
+
+    From,
+    {{complainant_name}}
+    {{address}}
+
+    Subject: Notice regarding my purchase made on {{purchase_date}}
+
+    Sir/Madam,
+
+    1. Facts
+    {{facts_narrative}}
+    Amount paid: {{amount_paid}}
+
+    2. Grounds
+    {{grounds}}
+
+    3. Demand
+    {{relief}}
+
+    Please do this within {{reply_days}} days of receiving this notice. If you do not, I will be free to approach the District Consumer Commission and the Legal Metrology authorities, and to claim costs, without further notice to you.
+
+    Documents attached
+    {{annexure_list}}
+
+    Yours faithfully,
+    {{complainant_name}}
+  hi: |
+    नोटिस
+
+    दिनांक: ____________________
+
+    सेवा में,
+    {{opposite_party}}
+    {{opposite_party_address}}
+
+    प्रेषक,
+    {{complainant_name}}
+    {{address}}
+
+    विषय: {{purchase_date}} को की गई मेरी खरीदारी के संबंध में नोटिस
+
+    महोदय/महोदया,
+
+    1. तथ्य
+    {{facts_narrative}}
+    चुकाई गई राशि: {{amount_paid}}
+
+    2. आधार
+    {{grounds}}
+
+    3. माँग
+    {{relief}}
+
+    कृपया यह इस नोटिस के मिलने के {{reply_days}} दिन के भीतर करें। ऐसा न होने पर मैं आपको और सूचना दिए बिना ज़िला उपभोक्ता आयोग और वैध माप विज्ञान प्राधिकरण के पास जाने तथा खर्च की माँग करने के लिए स्वतंत्र रहूँगा/रहूँगी।
+
+    संलग्न दस्तावेज़
+    {{annexure_list}}
+
+    भवदीय,
+    {{complainant_name}}

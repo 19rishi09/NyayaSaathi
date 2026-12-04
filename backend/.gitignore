@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+uploads/
+*.db
+.pytest_cache/
+# law data loading: downloaded vectors and the full cleaned text dumps are large and re-creatable
+ingest/cache/
+ingest/reports/*.cleaned.txt

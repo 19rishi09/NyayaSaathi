@@ -1,0 +1,133 @@
+# What kinds of problems the case engine understands, and what each one needs.
+# Edit this file to add a category. Nothing here is legal text: it only decides which
+# questions to ask, which proof to suggest and which documents to offer.
+#
+# required_facts: facts the user is asked for if they are still missing (paths into the case facts)
+# expected_evidence: proof types the verification step looks for
+# templates: documents offered, best first (ids from app/templates_library)
+# forum / filing_guide: keys in forum_rules.yaml and filing_guides.yaml
+
+fact_questions:
+  parties.opposite_party:
+    en: "Who did you buy from, or which office or company is the problem with? (name of the shop, company or office)"
+    hi: "आपने किससे खरीदा, या समस्या किस दुकान, कंपनी या कार्यालय से है? (दुकान, कंपनी या कार्यालय का नाम)"
+  dates.event:
+    en: "On what date did this happen? (for example the date of purchase or of your application)"
+    hi: "यह किस तारीख को हुआ? (जैसे खरीदारी या आपके आवेदन की तारीख)"
+  amounts.paid:
+    en: "How much did you pay, in rupees?"
+    hi: "आपने कितने रुपये चुकाए?"
+  amounts.claimed:
+    en: "How much money do you want back, in rupees?"
+    hi: "आप कितने रुपये वापस चाहते हैं?"
+
+categories:
+  consumer_overcharge_mrp:
+    label: {en: "Charged above MRP", hi: "MRP से ज़्यादा वसूली"}
+    required_facts: [parties.opposite_party, dates.event, amounts.paid]
+    expected_evidence: [bill, product_label]
+    evidence_hints:
+      en:
+        - "A photo of the bill or receipt that shows the price you paid"
+        - "A photo of the product label or packet that shows the MRP"
+        - "A photo of the shop name board, if you have one"
+      hi:
+        - "बिल या रसीद की फ़ोटो जिसमें आपका चुकाया दाम दिखे"
+        - "उत्पाद के लेबल या पैकेट की फ़ोटो जिसमें MRP दिखे"
+        - "दुकान के नाम के बोर्ड की फ़ोटो, अगर हो"
+    templates:
+      - id: legal_notice_to_seller
+        reason: {en: "A first written notice often settles this without going to a Commission.", hi: "पहला लिखित नोटिस अक्सर आयोग जाए बिना ही मामला सुलझा देता है।"}
+      - id: legal_metrology_complaint
+        reason: {en: "A complaint to the Legal Metrology department about selling above the printed price.", hi: "छपी कीमत से ऊपर बेचने पर वैध माप विज्ञान विभाग को शिकायत।"}
+      - id: consumer_complaint
+        reason: {en: "The main complaint for the District Consumer Commission (filed on e-Jagriti).", hi: "ज़िला उपभोक्ता आयोग के लिए मुख्य शिकायत (e-Jagriti पर दाखिल होती है)।"}
+    forum: consumer_commission
+    filing_guide: ejagriti
+
+  consumer_defective_goods_or_service:
+    label: {en: "Defective goods or service", hi: "खराब सामान या सेवा"}
+    required_facts: [parties.opposite_party, dates.event, amounts.paid]
+    expected_evidence: [bill, product_label]
+    evidence_hints:
+      en:
+        - "A photo of the bill or receipt, or the warranty card"
+        - "Photos or a short description of the defect"
+        - "Screenshots of messages with the seller or the service centre"
+      hi:
+        - "बिल या रसीद, या वारंटी कार्ड की फ़ोटो"
+        - "खराबी की फ़ोटो या छोटा विवरण"
+        - "विक्रेता या सर्विस सेंटर से हुई बातचीत के स्क्रीनशॉट"
+    templates:
+      - id: legal_notice_to_seller
+        reason: {en: "Ask the seller in writing to repair, replace or refund before going further.", hi: "आगे बढ़ने से पहले विक्रेता से लिखित में मरम्मत, बदलने या रिफ़ंड की माँग करें।"}
+      - id: consumer_complaint
+        reason: {en: "The main complaint for the District Consumer Commission (filed on e-Jagriti).", hi: "ज़िला उपभोक्ता आयोग के लिए मुख्य शिकायत (e-Jagriti पर दाखिल होती है)।"}
+    forum: consumer_commission
+    filing_guide: ejagriti
+
+  consumer_refund_denied:
+    label: {en: "Refund refused", hi: "रिफ़ंड से इनकार"}
+    required_facts: [parties.opposite_party, dates.event, amounts.paid]
+    expected_evidence: [bill]
+    evidence_hints:
+      en:
+        - "A photo of the bill, order confirmation or payment receipt"
+        - "Screenshots of the return request and the seller's replies"
+      hi:
+        - "बिल, ऑर्डर पुष्टि या भुगतान रसीद की फ़ोटो"
+        - "वापसी के अनुरोध और विक्रेता के जवाबों के स्क्रीनशॉट"
+    templates:
+      - id: legal_notice_to_seller
+        reason: {en: "A written demand for the refund is the usual first step.", hi: "रिफ़ंड की लिखित माँग आमतौर पर पहला कदम होती है।"}
+      - id: consumer_complaint
+        reason: {en: "The main complaint for the District Consumer Commission (filed on e-Jagriti).", hi: "ज़िला उपभोक्ता आयोग के लिए मुख्य शिकायत (e-Jagriti पर दाखिल होती है)।"}
+    forum: consumer_commission
+    filing_guide: ejagriti
+
+  rti_no_reply:
+    label: {en: "RTI with no reply", hi: "RTI का जवाब नहीं मिला"}
+    required_facts: [parties.opposite_party, dates.event]
+    expected_evidence: [notice]
+    evidence_hints:
+      en:
+        - "A photo or scan of your RTI application, with the date"
+        - "The postal receipt or the online registration number"
+        - "Any reply you received, even if it is incomplete"
+      hi:
+        - "आपके RTI आवेदन की फ़ोटो या स्कैन, तारीख सहित"
+        - "डाक की रसीद या ऑनलाइन पंजीकरण संख्या"
+        - "अगर कोई जवाब मिला हो, भले अधूरा हो"
+    templates:
+      - id: rti_first_appeal
+        reason: {en: "The first appeal is the next step when there is no reply or the reply is not satisfactory.", hi: "जवाब न मिलने या असंतोषजनक जवाब पर प्रथम अपील अगला कदम है।"}
+      - id: rti_application
+        reason: {en: "A fresh RTI application, if you need to ask again or ask something new.", hi: "नया RTI आवेदन, अगर आपको दोबारा या कुछ नया पूछना हो।"}
+    forum: rti_appeal
+    filing_guide: rti_online
+
+  online_fraud:
+    label: {en: "Online fraud", hi: "ऑनलाइन धोखाधड़ी"}
+    required_facts: [dates.event, amounts.paid]
+    expected_evidence: [other]
+    evidence_hints:
+      en:
+        - "Screenshots of the messages, payment and bank statement"
+        - "The phone number, UPI ID or website the fraudster used"
+      hi:
+        - "संदेशों, भुगतान और बैंक स्टेटमेंट के स्क्रीनशॉट"
+        - "धोखेबाज़ का फ़ोन नंबर, UPI आईडी या वेबसाइट"
+    templates: []
+    forum: cyber_crime
+    filing_guide: cybercrime
+
+  other:
+    label: {en: "Other", hi: "अन्य"}
+    required_facts: []
+    expected_evidence: []
+    evidence_hints:
+      en: ["Any bill, message or document related to the problem"]
+      hi: ["समस्या से जुड़ा कोई भी बिल, संदेश या दस्तावेज़"]
+    templates: []
+    forum: null
+    filing_guide: null

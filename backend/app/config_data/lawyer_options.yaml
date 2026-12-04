@@ -1,0 +1,33 @@
+# The choices on the "Find a lawyer" page. Keys are what the directory stores; labels are what people see.
+# To add a specialty, add it here and use its key in the lawyer data.
+specialties:
+  - {key: consumer, label: {en: "Consumer disputes", hi: "उपभोक्ता विवाद"}}
+  - {key: rti, label: {en: "RTI and public information", hi: "RTI और सूचना का अधिकार"}}
+  - {key: cyber, label: {en: "Cyber crime and online fraud", hi: "साइबर अपराध और ऑनलाइन धोखाधड़ी"}}
+  - {key: criminal, label: {en: "Criminal law", hi: "आपराधिक कानून"}}
+  - {key: family, label: {en: "Family and marriage", hi: "पारिवारिक और वैवाहिक"}}
+  - {key: property, label: {en: "Property and land", hi: "संपत्ति और भूमि"}}
+  - {key: civil, label: {en: "Civil cases", hi: "दीवानी मुकदमे"}}
+  - {key: labour, label: {en: "Labour and employment", hi: "श्रम और रोज़गार"}}
+  - {key: banking, label: {en: "Banking and finance", hi: "बैंकिंग और वित्त"}}
+  - {key: motor, label: {en: "Motor accident claims", hi: "मोटर दुर्घटना दावे"}}
+  - {key: tax, label: {en: "Tax", hi: "कर"}}
+  - {key: corporate, label: {en: "Company and business", hi: "कंपनी और व्यापार"}}
+  - {key: ip, label: {en: "Intellectual property", hi: "बौद्धिक संपदा"}}
+  - {key: environmental, label: {en: "Environment", hi: "पर्यावरण"}}
+  - {key: general, label: {en: "General practice", hi: "सामान्य वकालत"}}
+
+# Languages are stored by their English name (as in the lawyer data). Only the label shown to the user changes.
+languages:
+  English: {en: "English", hi: "अंग्रेज़ी"}
+  Hindi: {en: "Hindi", hi: "हिन्दी"}
+  Urdu: {en: "Urdu", hi: "उर्दू"}
+  Punjabi: {en: "Punjabi", hi: "पंजाबी"}
+  Bengali: {en: "Bengali", hi: "बांग्ला"}
+  Marathi: {en: "Marathi", hi: "मराठी"}
+  Gujarati: {en: "Gujarati", hi: "गुजराती"}
+  Tamil: {en: "Tamil", hi: "तमिल"}
+  Telugu: {en: "Telugu", hi: "तेलुगु"}
+  Kannada: {en: "Kannada", hi: "कन्नड़"}
+  Malayalam: {en: "Malayalam", hi: "मलयालम"}
+  Odia: {en: "Odia", hi: "ओड़िया"}

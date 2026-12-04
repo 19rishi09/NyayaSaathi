@@ -1,0 +1,119 @@
+# Step-by-step filing instructions for each portal. These are written without checking the live
+# portals, so every entry is "verified: false". A person must walk through each portal, correct
+# the steps and then set verified: true and fill in checked_on.
+# fee_note never states an amount: fees change, so the guide only points to the portal.
+
+guides:
+  ejagriti:
+    portal_name: "e-Jagriti"
+    portal_url: "https://e-jagriti.gov.in"
+    verified: false
+    checked_on: null
+    steps:
+      en:
+        - "Open the e-Jagriti portal in your browser."
+        - "Register with your mobile number, or log in if you already have an account."
+        - "Choose to file a new consumer complaint."
+        - "Select the Commission and enter the details of the opposite party (the seller or company)."
+        - "Enter your complaint using the draft you prepared here."
+        - "Upload the draft and your proof (bill, label, photos) as attachments."
+        - "Pay the fee shown on the portal, if one applies to your claim."
+        - "Submit, then note down the case or diary number and keep a copy of the acknowledgement."
+      hi:
+        - "अपने ब्राउज़र में e-Jagriti पोर्टल खोलें।"
+        - "अपने मोबाइल नंबर से रजिस्टर करें, या खाता पहले से है तो लॉग इन करें।"
+        - "नई उपभोक्ता शिकायत दर्ज करने का विकल्प चुनें।"
+        - "आयोग चुनें और विपक्षी पक्ष (विक्रेता या कंपनी) का विवरण भरें।"
+        - "यहाँ तैयार किए मसौदे की मदद से अपनी शिकायत भरें।"
+        - "मसौदा और अपने सबूत (बिल, लेबल, फ़ोटो) अटैचमेंट के रूप में अपलोड करें।"
+        - "अगर आपके दावे पर शुल्क लगता है तो पोर्टल पर दिखाया गया शुल्क चुकाएँ।"
+        - "जमा करें, फिर केस या डायरी संख्या नोट करें और पावती की प्रति रखें।"
+    documents_to_upload:
+      en: ["Your complaint (the draft from this app)", "Bill or receipt", "Photo of the product label", "Any notice you sent and the replies", "Your identity proof, if the portal asks for it"]
+      hi: ["आपकी शिकायत (इस ऐप का मसौदा)", "बिल या रसीद", "उत्पाद के लेबल की फ़ोटो", "आपने जो नोटिस भेजा और उसके जवाब", "पहचान प्रमाण, अगर पोर्टल माँगे"]
+    fee_note:
+      en: "The fee depends on the value of your claim. The portal shows the amount before you pay, so check it there."
+      hi: "शुल्क आपके दावे के मूल्य पर निर्भर करता है। भुगतान से पहले पोर्टल राशि दिखाता है, इसलिए वहीं जाँचें।"
+    helpline: null
+
+  rti_online:
+    portal_name: "RTI Online (central government)"
+    portal_url: "https://rtionline.gov.in"
+    verified: false
+    checked_on: null
+    steps:
+      en:
+        - "Check whether the office is covered by the central RTI portal. State government offices usually use their own state portal or accept applications and appeals by post."
+        - "Open the portal and choose to submit a first appeal (or a new application)."
+        - "Enter the registration number of your earlier RTI application, if you have one."
+        - "Enter the details of the Public Information Officer and the First Appellate Authority."
+        - "Paste or type your appeal from the draft you prepared here."
+        - "Attach your earlier application, proof of posting and any reply you received."
+        - "Pay the fee only if the portal asks for one for your kind of appeal."
+        - "Submit and note down the registration number."
+      hi:
+        - "देखें कि कार्यालय केंद्रीय RTI पोर्टल के दायरे में आता है या नहीं। राज्य सरकार के कार्यालय आमतौर पर अपना राज्य पोर्टल इस्तेमाल करते हैं या डाक से आवेदन और अपील लेते हैं।"
+        - "पोर्टल खोलें और प्रथम अपील (या नया आवेदन) जमा करने का विकल्प चुनें।"
+        - "अगर आपके पास पिछले RTI आवेदन की पंजीकरण संख्या है तो वह भरें।"
+        - "लोक सूचना अधिकारी और प्रथम अपीलीय प्राधिकारी का विवरण भरें।"
+        - "यहाँ तैयार किए मसौदे से अपनी अपील चिपकाएँ या लिखें।"
+        - "अपना पिछला आवेदन, डाक का प्रमाण और मिला हुआ कोई भी जवाब संलग्न करें।"
+        - "शुल्क तभी दें जब पोर्टल आपकी अपील के लिए माँगे।"
+        - "जमा करें और पंजीकरण संख्या नोट करें।"
+    documents_to_upload:
+      en: ["Your appeal (the draft from this app)", "Your earlier RTI application", "Postal receipt or online registration number", "The reply you received, if any"]
+      hi: ["आपकी अपील (इस ऐप का मसौदा)", "आपका पिछला RTI आवेदन", "डाक की रसीद या ऑनलाइन पंजीकरण संख्या", "मिला हुआ जवाब, अगर कोई हो"]
+    fee_note:
+      en: "Check on the portal whether any fee applies. Do not pay anyone outside the portal."
+      hi: "पोर्टल पर देखें कि कोई शुल्क लगता है या नहीं। पोर्टल के बाहर किसी को भुगतान न करें।"
+    helpline: null
+
+  national_consumer_helpline:
+    portal_name: "National Consumer Helpline"
+    portal_url: "https://consumerhelpline.gov.in"
+    verified: false
+    checked_on: null
+    steps:
+      en:
+        - "Open the National Consumer Helpline website or call the helpline number."
+        - "Register your grievance and name the company or seller."
+        - "Describe the problem and attach your bill and photos."
+        - "Note the docket number, then follow up with the company if it responds."
+        - "If the problem is not solved, go on to a consumer complaint."
+      hi:
+        - "राष्ट्रीय उपभोक्ता हेल्पलाइन की वेबसाइट खोलें या हेल्पलाइन नंबर पर कॉल करें।"
+        - "अपनी शिकायत दर्ज करें और कंपनी या विक्रेता का नाम बताएँ।"
+        - "समस्या बताएँ और बिल व फ़ोटो संलग्न करें।"
+        - "डॉकेट संख्या नोट करें, फिर कंपनी जवाब दे तो उससे बात आगे बढ़ाएँ।"
+        - "समस्या हल न हो तो उपभोक्ता शिकायत की ओर बढ़ें।"
+    documents_to_upload:
+      en: ["Bill or receipt", "Photos of the product or the problem"]
+      hi: ["बिल या रसीद", "उत्पाद या समस्या की फ़ोटो"]
+    fee_note: null
+    helpline: "1915"
+
+  cybercrime:
+    portal_name: "cybercrime.gov.in"
+    portal_url: "https://cybercrime.gov.in"
+    verified: false
+    checked_on: null
+    steps:
+      en:
+        - "Tell your bank about the transaction right away and ask it to block or freeze what it can."
+        - "Open the National Cyber Crime Reporting Portal and choose to report a financial fraud."
+        - "Enter the date, the amount and how the money was taken."
+        - "Add the phone number, UPI ID, website or account the fraudster used."
+        - "Upload screenshots and your bank statement."
+        - "Submit and note down the acknowledgement number."
+      hi:
+        - "तुरंत अपने बैंक को लेन-देन के बारे में बताएँ और जो हो सके उसे ब्लॉक या फ़्रीज़ करने को कहें।"
+        - "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल खोलें और वित्तीय धोखाधड़ी की रिपोर्ट चुनें।"
+        - "तारीख, राशि और पैसा कैसे लिया गया, यह भरें।"
+        - "धोखेबाज़ का फ़ोन नंबर, UPI आईडी, वेबसाइट या खाता जोड़ें।"
+        - "स्क्रीनशॉट और बैंक स्टेटमेंट अपलोड करें।"
+        - "जमा करें और पावती संख्या नोट करें।"
+    documents_to_upload:
+      en: ["Screenshots of messages and payment", "Bank statement showing the transaction", "Details of the fraudster (number, UPI ID, website)"]
+      hi: ["संदेशों और भुगतान के स्क्रीनशॉट", "लेन-देन दिखाने वाला बैंक स्टेटमेंट", "धोखेबाज़ का ब्योरा (नंबर, UPI आईडी, वेबसाइट)"]
+    fee_note: null
+    helpline: "1930"

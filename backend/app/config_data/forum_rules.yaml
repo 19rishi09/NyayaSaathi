@@ -1,0 +1,49 @@
+# Where a complaint goes and how long you have. The AI never decides these.
+# Every entry stays "verified: false" until a person has checked it against the official text and
+# portal, and then written the date of the check in "checked_on". The website shows a
+# "not yet verified" warning for anything that is still false.
+
+forums:
+  consumer_commission:
+    name: {en: "District Consumer Disputes Redressal Commission", hi: "ज़िला उपभोक्ता विवाद प्रतितोषण आयोग"}
+    portal_name: "e-Jagriti"
+    portal_url: "https://e-jagriti.gov.in"
+    notes:
+      en: "Which Commission you file in (District, State or National) depends on the value of your claim. Check the current limits on the portal before you file."
+      hi: "आप किस आयोग (ज़िला, राज्य या राष्ट्रीय) में शिकायत करेंगे, यह आपके दावे के मूल्य पर निर्भर है। दाखिल करने से पहले पोर्टल पर मौजूदा सीमाएँ देखें।"
+    rule_source: "Consumer Protection Act, 2019 (forums and pecuniary limits): TO BE CONFIRMED BY A PERSON"
+    verified: false
+    checked_on: null
+    limitation:
+      en: "A consumer complaint should normally be filed within two years from the date the problem arose. The Commission can allow a late complaint if there is a good reason."
+      hi: "उपभोक्ता शिकायत आमतौर पर समस्या होने की तारीख से दो साल के भीतर दाखिल करनी चाहिए। उचित कारण होने पर आयोग देर से दाखिल शिकायत भी मान सकता है।"
+      rule_source: "Consumer Protection Act, 2019, section 69: TO BE CONFIRMED BY A PERSON"
+      verified: false
+
+  rti_appeal:
+    name: {en: "First Appellate Authority of the public authority", hi: "लोक प्राधिकरण का प्रथम अपीलीय प्राधिकारी"}
+    portal_name: "RTI Online (central government)"
+    portal_url: "https://rtionline.gov.in"
+    notes:
+      en: "Send the first appeal to the First Appellate Authority named by the office you applied to. State government offices often have their own RTI portal or accept the appeal by post."
+      hi: "प्रथम अपील उस कार्यालय के प्रथम अपीलीय प्राधिकारी को भेजें जिसे आपने आवेदन दिया था। राज्य सरकार के कार्यालयों का अक्सर अपना RTI पोर्टल होता है या वे डाक से अपील लेते हैं।"
+    rule_source: "Right to Information Act, 2005 (first appeal): TO BE CONFIRMED BY A PERSON"
+    verified: false
+    checked_on: null
+    limitation:
+      en: "An RTI reply is due within 30 days of the application, and a first appeal should normally be filed within 30 days of the reply (or of the day the reply was due)."
+      hi: "RTI का जवाब आवेदन के 30 दिन के भीतर मिलना चाहिए, और प्रथम अपील आमतौर पर जवाब (या जवाब की नियत तारीख) के 30 दिन के भीतर दाखिल करनी चाहिए।"
+      rule_source: "Right to Information Act, 2005, sections 7 and 19: TO BE CONFIRMED BY A PERSON"
+      verified: false
+
+  cyber_crime:
+    name: {en: "National Cyber Crime Reporting Portal", hi: "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल"}
+    portal_name: "cybercrime.gov.in"
+    portal_url: "https://cybercrime.gov.in"
+    notes:
+      en: "Report online fraud as early as you can. Tell your bank about the transaction at the same time."
+      hi: "ऑनलाइन धोखाधड़ी की रिपोर्ट जितनी जल्दी हो सके करें। उसी समय अपने बैंक को लेन-देन के बारे में बताएँ।"
+    rule_source: "Portal details: TO BE CONFIRMED BY A PERSON"
+    verified: false
+    checked_on: null
+    limitation: null

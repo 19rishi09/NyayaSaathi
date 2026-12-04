@@ -1,0 +1,82 @@
+id: consumer_complaint
+draft_type: consumer_complaint
+title: {en: "Consumer complaint (District Commission)", hi: "उपभोक्ता शिकायत (ज़िला आयोग)"}
+description:
+  en: "The main complaint you file with the District Consumer Commission, for example on e-Jagriti."
+  hi: "ज़िला उपभोक्ता आयोग में दाखिल की जाने वाली मुख्य शिकायत, जैसे e-Jagriti पर।"
+required_fields:
+  - {key: complainant_name, type: text, from_facts: parties.user, use_account_name: true, label: {en: "Your full name", hi: "आपका पूरा नाम"}, help: {en: "As it should appear on the complaint.", hi: "जैसा शिकायत में दिखना चाहिए।"}}
+  - {key: address, type: textarea, label: {en: "Your address", hi: "आपका पता"}, help: {en: "House or flat, street, city, state and PIN code.", hi: "मकान या फ़्लैट, गली, शहर, राज्य और पिन कोड।"}}
+  - {key: opposite_party, type: text, from_facts: parties.opposite_party, label: {en: "Seller or company (opposite party)", hi: "विक्रेता या कंपनी (विपक्षी पक्ष)"}, help: {en: "Name of the shop or company you complain about.", hi: "जिस दुकान या कंपनी की शिकायत है उसका नाम।"}}
+  - {key: opposite_party_address, type: textarea, label: {en: "Address of the seller or company", hi: "विक्रेता या कंपनी का पता"}, help: {en: "Take it from the bill or the shop board.", hi: "बिल या दुकान के बोर्ड से लें।"}}
+  - {key: purchase_date, type: date, from_facts: dates.event, label: {en: "Date of purchase or of the problem", hi: "खरीदारी या समस्या की तारीख"}, help: {en: "", hi: ""}}
+  - {key: amount_paid, type: number, from_facts: amounts.paid, label: {en: "Amount you paid (₹)", hi: "आपने चुकाई राशि (₹)"}, help: {en: "", hi: ""}}
+body:
+  en: |
+    BEFORE THE DISTRICT CONSUMER DISPUTES REDRESSAL COMMISSION
+
+    Consumer complaint under the Consumer Protection Act, 2019
+
+    Complainant: {{complainant_name}}
+    Address: {{address}}
+
+    VERSUS
+
+    Opposite Party: {{opposite_party}}
+    Address: {{opposite_party_address}}
+
+    COMPLAINT
+
+    1. Facts of the case
+    {{facts_narrative}}
+    Date of purchase or of the problem: {{purchase_date}}
+    Amount paid: {{amount_paid}}
+
+    2. Grounds
+    {{grounds}}
+
+    3. Relief sought
+    {{relief}}
+
+    4. Documents attached
+    {{annexure_list}}
+
+    Place: ____________________
+    Date: ____________________
+
+    Complainant
+    {{complainant_name}}
+  hi: |
+    ज़िला उपभोक्ता विवाद प्रतितोषण आयोग के समक्ष
+
+    उपभोक्ता संरक्षण अधिनियम, 2019 के अंतर्गत उपभोक्ता शिकायत
+
+    शिकायतकर्ता: {{complainant_name}}
+    पता: {{address}}
+
+    बनाम
+
+    विपक्षी पक्ष: {{opposite_party}}
+    पता: {{opposite_party_address}}
+
+    शिकायत
+
+    1. मामले के तथ्य
+    {{facts_narrative}}
+    खरीदारी या समस्या की तारीख: {{purchase_date}}
+    चुकाई गई राशि: {{amount_paid}}
+
+    2. आधार
+    {{grounds}}
+
+    3. माँगा गया समाधान
+    {{relief}}
+
+    4. संलग्न दस्तावेज़
+    {{annexure_list}}
+
+    स्थान: ____________________
+    दिनांक: ____________________
+
+    शिकायतकर्ता
+    {{complainant_name}}

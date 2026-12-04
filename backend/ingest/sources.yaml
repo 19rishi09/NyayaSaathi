@@ -1,0 +1,135 @@
+# One entry per official document. To add another Act or Rules: copy an entry, change it, drop the PDF into
+# backend/ingest/pdfs/, then run:  python -m ingest.run --act <code> --dry-run
+#
+# Everything here is a pointer, not law: no section text is stored in this file.
+# "verified: false" means a human has not yet checked the entry. Set it to true after you have.
+#
+# Fields
+#   code           short unique id (letters, digits, underscore). Used on the command line and in the database.
+#   short_name     name shown in the app
+#   full_name      official title
+#   year           year of the Act or Rules
+#   kind           act | rules
+#   tier           1 = must do, 2 = if time allows
+#   pdf            file name inside backend/ingest/pdfs/
+#   download_page  where a human can find the official PDF (a website, not a direct link)
+#   source_url     exact address you downloaded the PDF from (fill this in after downloading)
+#   as_on          date the official text is up to date, as printed on the official site, e.g. 2024-01-31
+#   require_index  true (default): the PDF must contain an "Arrangement of Sections" list so completeness can be
+#                  checked. Set false only for a document that has none.
+#   index_markers  optional list of regular expressions that mark the start of the index, if the PDF uses
+#                  another title (for example "CONTENTS")
+#   strip_patterns optional list of regular expressions for extra header / footer lines to delete
+documents:
+  # ------------------------------ Tier 1 (must do) ------------------------------
+  - code: cpa2019
+    short_name: Consumer Protection Act, 2019
+    full_name: The Consumer Protection Act, 2019
+    year: 2019
+    kind: act
+    tier: 1
+    pdf: cpa2019.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+
+  - code: rti2005
+    short_name: Right to Information Act, 2005
+    full_name: The Right to Information Act, 2005
+    year: 2005
+    kind: act
+    tier: 1
+    pdf: rti2005.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+
+  - code: lma2009
+    short_name: Legal Metrology Act, 2009
+    full_name: The Legal Metrology Act, 2009
+    year: 2009
+    kind: act
+    tier: 1
+    pdf: lma2009.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+
+  - code: lmpc2011
+    short_name: Legal Metrology (Packaged Commodities) Rules, 2011
+    full_name: The Legal Metrology (Packaged Commodities) Rules, 2011
+    year: 2011
+    kind: rules
+    tier: 1
+    pdf: lmpc2011.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+    # Rules often have no "Arrangement of Rules" list. If yours has none, uncomment the next line, but then
+    # the tool cannot prove nothing is missing, so compare the rule count with the official PDF by hand.
+    # require_index: false
+
+  - code: itact2000
+    short_name: Information Technology Act, 2000
+    full_name: The Information Technology Act, 2000
+    year: 2000
+    kind: act
+    tier: 1
+    pdf: itact2000.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+
+  # ------------------------------ Tier 2 (if time allows) ------------------------------
+  - code: bns2023
+    short_name: Bharatiya Nyaya Sanhita, 2023
+    full_name: The Bharatiya Nyaya Sanhita, 2023
+    year: 2023
+    kind: act
+    tier: 2
+    pdf: bns2023.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+
+  - code: ecom2020
+    short_name: Consumer Protection (E-Commerce) Rules, 2020
+    full_name: The Consumer Protection (E-Commerce) Rules, 2020
+    year: 2020
+    kind: rules
+    tier: 2
+    pdf: ecom2020.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+
+  - code: ica1872
+    short_name: Indian Contract Act, 1872
+    full_name: The Indian Contract Act, 1872
+    year: 1872
+    kind: act
+    tier: 2
+    pdf: ica1872.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false
+
+  - code: mva1988
+    short_name: Motor Vehicles Act, 1988
+    full_name: The Motor Vehicles Act, 1988
+    year: 1988
+    kind: act
+    tier: 2
+    pdf: mva1988.pdf
+    download_page: https://www.indiacode.nic.in
+    source_url: null
+    as_on: null
+    verified: false

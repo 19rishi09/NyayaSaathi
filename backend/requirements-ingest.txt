@@ -1,0 +1,4 @@
+# Only needed to load law data (python -m ingest.run ...). The web app itself does not need these.
+pymupdf>=1.24.3
+pyyaml>=6.0
+rank-bm25>=0.2.2
