@@ -94,6 +94,10 @@ def big_act(n_sections: int, skip: tuple[int, ...] = ()) -> str:
     return "\n".join(index + body) + "\n"
 
 
+
+
+
+// this function is for making pdf
 def make_pdf(path, pages: list[str]) -> None:
     """Writes a small text PDF, one string per page, with PyMuPDF."""
     import pymupdf
